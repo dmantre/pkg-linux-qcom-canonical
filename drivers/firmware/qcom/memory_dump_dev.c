@@ -474,6 +474,10 @@ static int __init mem_dump_dev_init(void)
 	case 616:
 	case 709:
 	case 710:
+	/* Purwa chip IDs */
+	case 635:
+	case 711:
+	case 799:
 	/* Glymur chip IDs */
 	case 662:
 	case 698:
